@@ -44,4 +44,4 @@ LazyData: true
 RoxygenNote: 7.3.2
 VignetteBuilder: knitr
 NeedsCompilation: no
-Remotes: github::sentiweb/swMisc github::sentiweb/workspace
+Remotes: github::sentiweb/swMisc, github::sentiweb/workspace
